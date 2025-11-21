@@ -1,0 +1,7 @@
+{
+  "description": "EVN Bill Lookup App - Offline First",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "name": " EVN NO WEB API 1.0"
+}

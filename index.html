@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>EVN Bill Lookup</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400&family=Roboto+Condensed:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+      body {
+        font-family: 'Roboto', sans-serif;
+        background-color: #e0e5ec;
+        transition: background-color 0.3s ease;
+        touch-action: manipulation; /* Improves touch response */
+      }
+      
+      /* Neumorphism Base Classes */
+      .neu-flat {
+        background: #e0e5ec;
+        box-shadow: 9px 9px 16px rgb(163,177,198,0.6), -9px -9px 16px rgba(255,255,255, 0.5);
+        border-radius: 12px;
+      }
+      .neu-pressed {
+        background: #e0e5ec;
+        box-shadow: inset 6px 6px 10px 0 rgba(163,177,198, 0.7), inset -6px -6px 10px 0 rgba(255,255,255, 0.8);
+        border-radius: 12px;
+      }
+      
+      /* Dark Mode Neumorphism */
+      .dark body {
+        background-color: #2d3748;
+      }
+      .dark .neu-flat {
+        background: #2d3748;
+        box-shadow: 5px 5px 10px #1a202c, -5px -5px 10px #4a5568;
+      }
+      .dark .neu-pressed {
+        background: #2d3748;
+        box-shadow: inset 5px 5px 10px #1a202c, inset -5px -5px 10px #4a5568;
+      }
+
+      /* EVN Theme (Orange/Blue hint) */
+      .evn body {
+        background-color: #f0f4f8;
+      }
+      .evn .neu-flat {
+        background: #f0f4f8;
+        box-shadow: 6px 6px 12px #cbd5e0, -6px -6px 12px #ffffff;
+        border: 1px solid rgba(255, 165, 0, 0.1);
+      }
+
+      .hide-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .hide-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+
+      @keyframes blink {
+        0% { opacity: 1; }
+        50% { opacity: 0.5; }
+        100% { opacity: 1; }
+      }
+      .animate-blink {
+        animation: blink 1s infinite;
+      }
+      
+      /* Print Specific Fonts */
+      .font-receipt {
+        font-family: 'Roboto Condensed', sans-serif;
+      }
+      
+      /* Prevent zoom on iOS inputs */
+      input, select, textarea {
+        font-size: 16px !important;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
